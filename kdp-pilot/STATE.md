@@ -28,7 +28,10 @@ Branch: `claude/mg-series-kdp-pilot-q6qsc5`
 5. Defaults set (veto before V4): series title *The Beastwardens* · Book 1 *The Door Behind the Clock* · hero Bram Flint (boy, 10) · keep mother-Warden arc · epic-but-safe peril.
 
 ## Open decision blocking progress
-6. **[V3→V4] Final go to draft Book 1 manuscript** (or veto any default in #5). Series bible + outline otherwise approved-pending-go.
+6. **[V3→V4] Register verdict on `manuscripts/book1-chapter1-sample.md`:** "① keep" → draft remaining 11 chapters at that register · "② enrich" → rewrite Ch.1 + draft at ages 8–10 (~22–28k), update locked spec. Then V4.
+
+## Handoff package (2026-11-22)
+Self-contained handoff created for porting to a new repo. Entry point: **`HANDOFF.md`**. Added: `series-bible/character-charts.md`, `art/art-bible-and-prompts.md` (specs + generation prompt scripts; NO art generated yet — gated to V5), `template/production-playbook.md` (reusable loop + gates). To resume elsewhere: copy the whole `kdp-pilot/` folder; read HANDOFF.md → STATE.md → series-bible.
 
 ## Hard constraints (do not violate)
 - No art generation before V5 approval. No Book 2/3 art at all this pilot.
