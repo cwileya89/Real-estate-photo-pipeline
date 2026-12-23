@@ -10,7 +10,7 @@ Branch: `claude/mg-series-kdp-pilot-q6qsc5`
 | V2 | 3 series concepts + 3 pen names | ✅ DONE → `research/V2-concepts-and-names.md` | ✅ Owner selected Thornhollow + Jonah Vesper |
 | V2b | Mock first chapters (HP/LOTR steer) | ✅ DONE → `research/V2b-concept-mockups.md` | ✅ Owner chose Direction A (Beastwardens) |
 | V3 | Series bible + Book 1 outline + blurb (REWRITTEN for Beastwardens) | ✅ DONE → `series-bible/series-bible.md` + `series-bible/book1-outline.md` | **Owner approves + confirms §11 choices** |
-| V4 | Book 1 manuscript (8–12k words) | 🟡 DRAFT 1 (all 12 ch) → `manuscripts/book1-the-door-behind-the-clock.md` — **~5.8k words, UNDER spec; expansion pass needed to reach 8–12k** | — |
+| V4 | Book 1 manuscript (8–12k words) | ✅ DRAFT 2 (expanded) → `manuscripts/book1-the-door-behind-the-clock.md` — **~10,840 story words, in spec**; per-chapter reading level flagged; Ch.12 hooks Book 2. One editorial pass pending (reconcile hero age 10 vs 11). | — |
 | V5 | Style lock (char sheet + style ref) + $120 art PASS/FAIL | ⬜ | Owner approves art spend |
 | V6 | Book 1 interior art (1/chapter, 300 DPI) | ⬜ | Report credit cost |
 | V7 | Covers (ebook + wrap + thumbnail test) | ⬜ | Owner approves |
