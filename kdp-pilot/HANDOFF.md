@@ -1,7 +1,9 @@
 # PROJECT HANDOFF — *The Beastwardens* (KDP illustrated-series pilot)
 
 **Purpose:** everything needed to resume this project from scratch in a different repo. This `kdp-pilot/` folder is self-contained — copy the whole folder into the new repo and start from this file.
-**Last updated:** 2026-11-22 · **Imprint:** Vale Studio · **Pen name:** Jonah Vesper · **Original branch:** `claude/mg-series-kdp-pilot-q6qsc5` (repo `cwileya89/Real-estate-photo-pipeline`).
+**Last updated:** 2026-12-23 · **Imprint:** Vale Studio · **Pen name:** Jonah Vesper · **Original branch:** `claude/mg-series-kdp-pilot-q6qsc5` (repo `cwileya89/Real-estate-photo-pipeline`).
+
+> **i6 expansion (2026-12-23):** project is now a multi-line publishing loop. See `template/i6-review-and-expand-prompt.md` (the next-phase prompt) and `series-bible/voice-craft-system.md` (the Dahl-led voice system for the upper-MG line). Build sequence of record: Beastwardens Book 1 → coloring book → YouTube Shorts → Dahl-voiced upper-MG (ages 8–12; the owner's "YA" ask, reframed) → moral picture books. Beastwardens register locked to Option ①; Book 1 drafting underway.
 
 ---
 

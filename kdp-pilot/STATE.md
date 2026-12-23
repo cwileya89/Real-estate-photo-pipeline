@@ -10,7 +10,7 @@ Branch: `claude/mg-series-kdp-pilot-q6qsc5`
 | V2 | 3 series concepts + 3 pen names | ✅ DONE → `research/V2-concepts-and-names.md` | ✅ Owner selected Thornhollow + Jonah Vesper |
 | V2b | Mock first chapters (HP/LOTR steer) | ✅ DONE → `research/V2b-concept-mockups.md` | ✅ Owner chose Direction A (Beastwardens) |
 | V3 | Series bible + Book 1 outline + blurb (REWRITTEN for Beastwardens) | ✅ DONE → `series-bible/series-bible.md` + `series-bible/book1-outline.md` | **Owner approves + confirms §11 choices** |
-| V4 | Book 1 manuscript (8–12k words) | ⬜ | — |
+| V4 | Book 1 manuscript (8–12k words) | ⬜ IN PROGRESS — register ① locked; Ch.1 done, drafting Ch.2–12 | — |
 | V5 | Style lock (char sheet + style ref) + $120 art PASS/FAIL | ⬜ | Owner approves art spend |
 | V6 | Book 1 interior art (1/chapter, 300 DPI) | ⬜ | Report credit cost |
 | V7 | Covers (ebook + wrap + thumbnail test) | ⬜ | Owner approves |
@@ -27,8 +27,13 @@ Branch: `claude/mg-series-kdp-pilot-q6qsc5`
 4. ✅ Size: **Option ① — illustrated chapter book, ~11–12k words, ages 7–9, ~12 illustrations** (Dragon Masters scale, NOT Wings-of-Fire scale). Fast illustrated loop preserved.
 5. Defaults set (veto before V4): series title *The Beastwardens* · Book 1 *The Door Behind the Clock* · hero Bram Flint (boy, 10) · keep mother-Warden arc · epic-but-safe peril.
 
-## Open decision blocking progress
-6. **[V3→V4] Register verdict on `manuscripts/book1-chapter1-sample.md`:** "① keep" → draft remaining 11 chapters at that register · "② enrich" → rewrite Ch.1 + draft at ages 8–10 (~22–28k), update locked spec. Then V4.
+6. ✅ **Register (resolved by owner delegation "do what's right"):** **Option ① — keep** the Chapter 1 sample register. V4 proceeds at that voice. Next action: draft Book 1's remaining 11 chapters.
+
+## Portfolio (i6) — plan of record
+Owner delegated judgment ("do what you think is right and will be profitable") + asked for a Roald-Dahl-led voice on the "YA" line. Decisions:
+- **"YA" line reframed → Dahl-voiced upper-MG (ages 8–12)**, not teen YA (declining/mature-skewing market). Craft system built: `series-bible/voice-craft-system.md` (Dahl engine + Walliams/Snicket/Stine/DiCamillo; emulate craft not Dahl's dated cruelty).
+- **Build sequence (locked):** (1) finish/validate **Beastwardens Book 1** → (2) **coloring book** (cheapest, print-native, reuses Beastwardens art) → (3) **YouTube Shorts** on whatever ships first → (4) **Dahl-voiced upper-MG line** → (5) **moral picture books** (art-cost heavy). Full brief: `template/i6-review-and-expand-prompt.md`.
+- Each new line is its own gated workstream (research memo → plan → owner approval → produce). Label next prompt revision **i7**.
 
 ## Handoff package (2026-11-22)
 Self-contained handoff created for porting to a new repo. Entry point: **`HANDOFF.md`**. Added: `series-bible/character-charts.md`, `art/art-bible-and-prompts.md` (specs + generation prompt scripts; NO art generated yet — gated to V5), `template/production-playbook.md` (reusable loop + gates). To resume elsewhere: copy the whole `kdp-pilot/` folder; read HANDOFF.md → STATE.md → series-bible.
